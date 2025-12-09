@@ -15,6 +15,8 @@ Visual Studio Code’s package installer is less than 100MB and consumes less th
 Updating VS Code is easy. When an update is available, it displays a notification prompt. For Windows users, you’ll have to click on the notification to download and install the latest version. The download process occurs in the background while you’re working. When it’s ready to install, a restart prompt will appear. Clicking this will install the update for you and restart VS Code.
 For Ubuntu-based distributions, clicking on the update notification will simply open the website for you to download the latest installer. A much easier way is simply running sudo apt update && sudo apt upgrade -y. This will update all installed Linux packages including Visual Studio Code. The reason this works is because VS Code added its repo to your package repo registry during the initial installation. You can find the repo information on this path: /etc/apt/sources.list.d/vscode.list.
 ## User Interface
+Let’s first get acquainted with the user interface:
+
 ## Working with Projects 
 ## Version Control with Git
 ## Creating and Running Code
